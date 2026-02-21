@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teztecch Bank - Your Trusted Financial Partner</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+
+
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white main-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="brand-logo">
+                    <img src="assets/image/tez-logo.png" alt="Teztecch Bank Logo" style="height:55px;">
+                    <span class="brand-name">Teztecch<span class="brand-highlight">Bank</span></span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle active" href="personal.html" data-bs-toggle="dropdown">Personal</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-3">
+                                        <h6 class="mega-title">Accounts</h6>
+                                        <a href="personal.html#savings" class="mega-link">Savings Account</a>
+                                        <a href="personal.html#current" class="mega-link">Current Account</a>
+                                        <a href="personal.html#salary" class="mega-link">Salary Account</a>
+                                        <a href="personal.html#fd" class="mega-link">Fixed Deposit</a>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <h6 class="mega-title">Cards</h6>
+                                        <a href="personal.html#credit-cards" class="mega-link">Credit Cards</a>
+                                        <a href="personal.html#debit-cards" class="mega-link">Debit Cards</a>
+                                        <a href="personal.html#prepaid" class="mega-link">Prepaid Cards</a>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <h6 class="mega-title">Loans</h6>
+                                        <a href="loans.html#home" class="mega-link">Home Loan</a>
+                                        <a href="loans.html#personal" class="mega-link">Personal Loan</a>
+                                        <a href="loans.html#car" class="mega-link">Car Loan</a>
+                                        <a href="loans.html#education" class="mega-link">Education Loan</a>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <h6 class="mega-title">Investments</h6>
+                                        <a href="personal.html#mutual-funds" class="mega-link">Mutual Funds</a>
+                                        <a href="personal.html#insurance" class="mega-link">Insurance</a>
+                                        <a href="personal.html#wealth" class="mega-link">Wealth Management</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle" href="business.html" data-bs-toggle="dropdown">Business</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-4">
+                                        <h6 class="mega-title">Business Banking</h6>
+                                        <a href="business.html#current" class="mega-link">Current Account</a>
+                                        <a href="business.html#overdraft" class="mega-link">Overdraft Facility</a>
+                                        <a href="business.html#cash" class="mega-link">Cash Management</a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <h6 class="mega-title">Business Loans</h6>
+                                        <a href="business.html#working-capital" class="mega-link">Working Capital</a>
+                                        <a href="business.html#term-loan" class="mega-link">Term Loans</a>
+                                        <a href="business.html#trade" class="mega-link">Trade Finance</a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <h6 class="mega-title">Digital Solutions</h6>
+                                        <a href="business.html#corporate-net" class="mega-link">Corporate Net Banking</a>
+                                        <a href="business.html#payments" class="mega-link">Payment Solutions</a>
+                                        <a href="business.html#pos" class="mega-link">POS Systems</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle" href="nri.html" data-bs-toggle="dropdown">NRI</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row">
+                                 <a href="nri.html#nre" class="mega-link">NRE Account</a>
+                                        <a href="nri.html#nro" class="mega-link">NRO Account</a>
+                                        <a href="nri.html#fcnr" class="mega-link">FCNR Account</a>
+                                    </div>
+                              <div class="col-lg-4">
+                                        <h6 class="mega-title">NRI Accounts</h6>
+                                                      <div class="col-lg-4">
+                                       <h6 class="mega-title">NRI Services</h6>
+                                        <a href="nri.html#remittance" class="mega-link">Money Transfer</a>
+                                    <a href="nri.html#investments" class="mega-link">Investment Options</a>
+                                        <a href="nri.html#loans" class="mega-link">NRI Loans</a>
+                                    </div>
+                                    <div class="col-lg-4"></div>
+                                        <h6 class="mega-title">Support</h6>
+                                        <a href="contact.html" class="mega-link">Contact Us</a>
+                                        <a href="nri.html#faq" class="mega-link">FAQs</a>
+                                        <a href="nri.html#forms" class="mega-link">Download Forms</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="loans.html">Loans</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="btn btn-login">
+                            <i class="fas fa-user-circle"></i> Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <section id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,50,30,0.7), rgba(0,50,30,0.7)), url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600');">
+                    <div class="container">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Welcome to the Future of Banking</h1>
+                            <p class="carousel-subtitle">Experience seamless digital banking with Teztecch Bank - Your trusted financial partner</p>
+                            <div class="carousel-buttons">
+                                <a href="personal.html" class="btn btn-primary-custom">Open Account</a>
+                                <a href="loans.html" class="btn btn-secondary-custom">Apply for Loan</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,50,30,0.7), rgba(0,50,30,0.7)), url('https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1600');">
+                    <div class="container">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Home Loans at 6.5% p.a.</h1>
+                            <p class="carousel-subtitle">Turn your dream home into reality with our attractive home loan offers</p>
+                            <div class="carousel-buttons">
+                                <a href="loans.html#home" class="btn btn-primary-custom">Apply Now</a>
+                                <a href="loans.html" class="btn btn-secondary-custom">Calculate EMI</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,50,30,0.7), rgba(0,50,30,0.7)), url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600');">
+                    <div class="container">
+                        <div class="carousel-content">
+                            <h1 class="carousel-title">Premium Credit Cards</h1>
+                            <p class="carousel-subtitle">Earn 5X rewards on every purchase. Exclusive lounge access worldwide</p>
+                            <div class="carousel-buttons">
+                                <a href="personal.html#credit-cards" class="btn btn-primary-custom">Get Card</a>
+                                <a href="personal.html#cards" class="btn btn-secondary-custom">View Benefits</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </section>
+
+    <!-- Quick Services -->
+    <section class="quick-services">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-lg-3 col-md-6">
+                    <div class="quick-service-box" onclick="window.location.href='personal.html'">
+                        <div class="service-icon">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <h5>Open Account</h5>
+                        <p>Start your banking journey today</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="quick-service-box" onclick="window.location.href='loans.html'">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h5>Apply for Loan</h5>
+                        <p>Quick approval in 24 hours</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="quick-service-box" onclick="window.location.href='personal.html#cards'">
+                        <div class="service-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h5>Get Credit Card</h5>
+                        <p>Instant approval & rewards</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="quick-service-box" onclick="window.location.href='login.html'">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h5>Digital Banking</h5>
+                        <p>Bank anytime, anywhere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accounts Section -->
+    <section class="accounts-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Banking Solutions</span>
+                <h2 class="section-title">Our Account Offerings</h2>
+                <p class="section-description">Choose the perfect account that suits your financial needs</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="account-card">
+                        <div class="card-badge">Popular</div>
+                        <div class="account-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <h4>Savings Account</h4>
+                        <div class="account-rate">
+                            <span class="rate-value">7.0%</span>
+                            <span class="rate-label">Interest Rate p.a.</span>
+                        </div>
+                        <ul class="account-features">
+                            <li><i class="fas fa-check-circle"></i> Zero minimum balance</li>
+                            <li><i class="fas fa-check-circle"></i> Free debit card</li>
+                            <li><i class="fas fa-check-circle"></i> Unlimited ATM withdrawals</li>
+                            <li><i class="fas fa-check-circle"></i> Mobile & Net Banking</li>
+                        </ul>
+                        <a href="personal.html#savings" class="btn btn-account">Open Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="account-card">
+                        <div class="account-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h4>Current Account</h4>
+                        <div class="account-rate">
+                            <span class="rate-value">Free</span>
+                            <span class="rate-label">For Business</span>
+                        </div>
+                        <ul class="account-features">
+                            <li><i class="fas fa-check-circle"></i> Unlimited transactions</li>
+                            <li><i class="fas fa-check-circle"></i> Overdraft facility</li>
+                            <li><i class="fas fa-check-circle"></i> Free cash deposits</li>
+                            <li><i class="fas fa-check-circle"></i> Business solutions</li>
+                        </ul>
+                        <a href="business.html#current" class="btn btn-account">Open Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="account-card">
+                        <div class="account-icon">
+                            <i class="fas fa-money-check-alt"></i>
+                        </div>
+                        <h4>Salary Account</h4>
+                        <div class="account-rate">
+                            <span class="rate-value">₹0</span>
+                            <span class="rate-label">Maintenance Fee</span>
+                        </div>
+                        <ul class="account-features">
+                            <li><i class="fas fa-check-circle"></i> Zero balance account</li>
+                            <li><i class="fas fa-check-circle"></i> Pre-approved loans</li>
+                            <li><i class="fas fa-check-circle"></i> Free insurance cover</li>
+                            <li><i class="fas fa-check-circle"></i> Exclusive offers</li>
+                        </ul>
+                        <a href="personal.html#salary" class="btn btn-account">Open Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards-section section-padding bg-light-green">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Premium Cards</span>
+                <h2 class="section-title">Credit & Debit Cards</h2>
+                <p class="section-description">Experience premium banking with our exclusive card offerings</p>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="card-showcase">
+                        <div class="credit-card-visual">
+                            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=600" alt="Credit Card" class="card-img">
+                        </div>
+                        <div class="card-details">
+                            <h3>Platinum Credit Card</h3>
+                            <p>Enjoy unlimited rewards and exclusive privileges</p>
+                            <div class="card-benefits">
+                                <div class="benefit-item">
+                                    <i class="fas fa-gift"></i>
+                                    <span>Welcome Bonus ₹5,000</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-plane"></i>
+                                    <span>Airport Lounge Access</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-percent"></i>
+                                    <span>5X Rewards on Every Spend</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Zero Liability Protection</span>
+                                </div>
+                            </div>
+                            <a href="personal.html#credit-cards" class="btn btn-primary-custom mt-3">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card-showcase">
+                        <div class="credit-card-visual">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600" alt="Debit Card" class="card-img">
+                        </div>
+                        <div class="card-details">
+                            <h3>Premium Debit Card</h3>
+                            <p>Shop globally with enhanced security features</p>
+                            <div class="card-benefits">
+                                <div class="benefit-item">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Accepted Worldwide</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span>Online Shopping Offers</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Contactless Payments</span>
+                                </div>
+                                <div class="benefit-item">
+                                    <i class="fas fa-bell"></i>
+                                    <span>Instant Alerts</span>
+                                </div>
+                            </div>
+                            <a href="personal.html#debit-cards" class="btn btn-primary-custom mt-3">Get Card</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loans Section -->
+    <section class="loans-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Loan Solutions</span>
+                <h2 class="section-title">Achieve Your Dreams</h2>
+                <p class="section-description">Flexible loan options with competitive interest rates</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="loan-card">
+                        <div class="loan-icon-wrapper">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4>Home Loan</h4>
+                        <div class="loan-interest">
+                            <span>6.5% p.a.</span>
+                            <small>onwards</small>
+                        </div>
+                        <p>Up to ₹5 Crore</p>
+                        <a href="loans.html#home" class="loan-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="loan-card">
+                        <div class="loan-icon-wrapper">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>Personal Loan</h4>
+                        <div class="loan-interest">
+                            <span>9.5% p.a.</span>
+                            <small>onwards</small>
+                        </div>
+                        <p>Up to ₹25 Lakh</p>
+                        <a href="loans.html#personal" class="loan-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="loan-card">
+                        <div class="loan-icon-wrapper">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h4>Car Loan</h4>
+                        <div class="loan-interest">
+                            <span>7.5% p.a.</span>
+                            <small>onwards</small>
+                        </div>
+                        <p>Up to 90% Funding</p>
+                        <a href="loans.html#car" class="loan-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="loan-card">
+                        <div class="loan-icon-wrapper">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Education Loan</h4>
+                        <div class="loan-interest">
+                            <span>8.0% p.a.</span>
+                            <small>onwards</small>
+                        </div>
+                        <p>Study Abroad</p>
+                        <a href="loans.html#education" class="loan-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Banking -->
+    <section class="digital-banking-section section-padding bg-dark-green text-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="digital-content">
+                        <span class="section-label-light">Digital Banking</span>
+                        <h2 class="section-title-light">Bank on the Go</h2>
+                        <p class="section-description-light">Experience seamless banking with our award-winning mobile app and internet banking platform</p>
+                        <div class="digital-features">
+                            <div class="feature-box">
+                                <i class="fas fa-mobile-alt"></i>
+                                <div>
+                                    <h5>Mobile Banking</h5>
+                                    <p>Complete banking at your fingertips</p>
+                                </div>
+                            </div>
+                            <div class="feature-box">
+                                <i class="fas fa-qrcode"></i>
+                                <div>
+                                    <h5>UPI Payments</h5>
+                                    <p>Instant money transfers</p>
+                                </div>
+                            </div>
+                            <div class="feature-box">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h5>Secure Banking</h5>
+                                    <p>Bank-grade encryption</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="app-download-buttons">
+                            <a href="#" class="app-btn">
+                                <i class="fab fa-google-play"></i>
+                                <div>
+                                    <small>GET IT ON</small>
+                                    <strong>Google Play</strong>
+                                </div>
+                            </a>
+                            <a href="#" class="app-btn">
+                                <i class="fab fa-apple"></i>
+                                <div>
+                                    <small>Download on the</small>
+                                    <strong>App Store</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="digital-image">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600" alt="Mobile Banking" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats-section section-padding">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="5000000">2500</h3>
+                        <p class="stat-label">Happy Customers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="2500">50</h3>
+                        <p class="stat-label">Branches</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="5000">25</h3>
+                        <p class="stat-label">ATMs</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="50">50</h3>
+                        <p class="stat-label">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Section -->
+    <section class="investment-section section-padding bg-light-green">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Grow Your Wealth</span>
+                <h2 class="section-title">Investment Solutions</h2>
+                <p class="section-description">Build a secure financial future with our diversified investment options</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="investment-card">
+                        <div class="investment-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Mutual Funds</h4>
+                        <p>Wide range of equity, debt, and hybrid funds to match your risk profile</p>
+                        <ul class="investment-list">
+                            <li>SIP starting ₹500</li>
+                            <li>Expert fund management</li>
+                            <li>Tax benefits</li>
+                        </ul>
+                        <a href="personal.html#mutual-funds" class="btn btn-outline-primary-custom">Invest Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="investment-card">
+                        <div class="investment-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h4>Fixed Deposits</h4>
+                        <p>Secure your savings with guaranteed returns and flexible tenures</p>
+                        <ul class="investment-list">
+                            <li>Up to 7.5% interest</li>
+                            <li>Tenure: 7 days to 10 years</li>
+                            <li>Auto-renewal facility</li>
+                        </ul>
+                        <a href="personal.html#fd" class="btn btn-outline-primary-custom">Open FD</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="investment-card">
+                        <div class="investment-icon">
+                            <i class="fas fa-umbrella"></i>
+                        </div>
+                        <h4>Insurance Plans</h4>
+                        <p>Protect your loved ones with comprehensive life and health insurance</p>
+                        <ul class="investment-list">
+                            <li>Term & endowment plans</li>
+                            <li>Health insurance</li>
+                            <li>Tax saving benefits</li>
+                        </ul>
+                        <a href="personal.html#insurance" class="btn btn-outline-primary-custom">Get Insured</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Limited Time</span>
+                <h2 class="section-title">Special Offers</h2>
+                <p class="section-description">Exclusive deals for our valued customers</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">New</div>
+                        <img src="https://images.unsplash.com/photo-1607863680198-23d4b2565df0?w=400" alt="Offer" class="offer-img">
+                        <div class="offer-content">
+                            <h4>Zero Processing Fee</h4>
+                            <p>Get home loans with zero processing fee this month</p>
+                            <a href="loans.html#home" class="offer-btn">Apply Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">Hot</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400" alt="Offer" class="offer-img">
+                        <div class="offer-content">
+                            <h4>₹1000 Cashback</h4>
+                            <p>Open a new savings account and get instant cashback</p>
+                            <a href="personal.html#savings" class="offer-btn">Open Account <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">Limited</div>
+                        <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=400" alt="Offer" class="offer-img">
+                        <div class="offer-content">
+                            <h4>5X Reward Points</h4>
+                            <p>Earn 5X rewards on credit card spends above ₹10,000</p>
+                            <a href="personal.html#credit-cards" class="offer-btn">Get Card <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-section section-padding bg-gradient-green text-white">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label-light">Our Strengths</span>
+                <h2 class="section-title-light">Why Choose Teztecch Bank</h2>
+                <p class="section-description-light">Your trusted financial partner for over two decades</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-box">
+                        <div class="why-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h4>100% Secure</h4>
+                        <p>Bank-grade encryption and multi-factor authentication</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-box">
+                        <div class="why-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>24/7 Support</h4>
+                        <p>Round-the-clock customer service at your disposal</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-box">
+                        <div class="why-icon">
+                            <i class="fas fa-percent"></i>
+                        </div>
+                        <h4>Best Rates</h4>
+                        <p>Competitive interest rates on all banking products</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="why-box">
+                        <div class="why-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Quick Approval</h4>
+                        <p>Instant loan approvals with minimal documentation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-label">Customer Reviews</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-description">Real experiences from real people</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Best banking experience ever! The home loan process was incredibly smooth and the team was very supportive throughout."</p>
+                        <div class="customer-info">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Customer" class="customer-avatar">
+                            <div>
+                                <h6 class="customer-name">Rajesh Kumar</h6>
+                                <p class="customer-location">Mumbai</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Their mobile app is fantastic! Banking has never been this easy. Quick transfers, bill payments - everything at my fingertips."</p>
+                        <div class="customer-info">
+                            <img src="https://i.pravatar.cc/150?img=45" alt="Customer" class="customer-avatar">
+                            <div>
+                                <h6 class="customer-name">Priya Sharma</h6>
+                                <p class="customer-location">Delhi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Excellent investment options with great returns. My financial advisor helped me build a perfect portfolio for my goals."</p>
+                        <div class="customer-info">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="Customer" class="customer-avatar">
+                            <div>
+                                <h6 class="customer-name">Amit Patel</h6>
+                                <p class="customer-location">Bangalore</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="cta-title">Ready to Start Your Banking Journey?</h2>
+                    <p class="cta-text">Open your account today and experience world-class banking services</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="personal.html" class="btn btn-cta">Get Started Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-widget">
+                            <div class="footer-brand">
+                                <i class="fas fa-landmark"></i>
+                                <span>Teztecch<span class="highlight">Bank</span></span>
+                            </div>
+                            <p class="footer-about">Your trusted financial partner providing innovative banking solutions for individuals and businesses across the nation.</p>
+                            <div class="footer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="footer-title">Personal</h5>
+                            <ul class="footer-links">
+                                <li><a href="personal.html#savings">Savings Account</a></li>
+                                <li><a href="personal.html#current">Current Account</a></li>
+                                <li><a href="personal.html#credit-cards">Credit Cards</a></li>
+                                <li><a href="personal.html#debit-cards">Debit Cards</a></li>
+                                <li><a href="personal.html#fd">Fixed Deposits</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="footer-title">Loans</h5>
+                            <ul class="footer-links">
+                                <li><a href="loans.html#home">Home Loan</a></li>
+                                <li><a href="loans.html#personal">Personal Loan</a></li>
+                                <li><a href="loans.html#car">Car Loan</a></li>
+                                <li><a href="loans.html#education">Education Loan</a></li>
+                                <li><a href="loans.html#business">Business Loan</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="footer-title">Quick Links</h5>
+                            <ul class="footer-links">
+                                <li><a href="business.html">Business Banking</a></li>
+                                <li><a href="nri.html">NRI Services</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                                <li><a href="login.html">Login</a></li>
+                                <li><a href="#">Careers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="footer-title">Contact</h5>
+                            <ul class="footer-contact">
+                                <li><i class="fas fa-phone"></i> 1800-266-0000</li>
+                                <li><i class="fas fa-envelope"></i> care@teztecchbank.com</li>
+                                <li><i class="fas fa-map-marker-alt"></i> Nagpur, India</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">© 2026 Teztecch Bank. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <ul class="footer-bottom-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTopBtn" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const counters = document.querySelectorAll(".counter");
+  const section = document.querySelector(".stats-section");
+
+  if (!section) return; // agar section na mile to error nahi dega
+
+  let started = false;
+
+  function runCounter() {
+
+    const sectionPosition = section.getBoundingClientRect().top;
+    const screenPosition = window.innerHeight;
+
+    if (sectionPosition < screenPosition - 100 && !started) {
+
+      counters.forEach(counter => {
+
+        const target = parseInt(counter.getAttribute("data-target"));
+        let count = 0;
+        const speed = target / 100;
+
+        const update = () => {
+          count += speed;
+
+          if (count < target) {
+            counter.innerText = Math.floor(count);
+            requestAnimationFrame(update);
+          } else {
+            counter.innerText = target;
+          }
+        };
+
+        update();
+      });
+
+      started = true;
+    }
+  }
+
+  window.addEventListener("scroll", runCounter);
+});
+</script>
+
+</body>
+</html>
